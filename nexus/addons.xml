@@ -669,6 +669,26 @@ Addon criado por BlackEagle.
     </assets>
   </extension>
 </addon>
+<addon id="plugin.video.aguiavavoo" version="20.7.3" name="[COLOR red]Aguia[/COLOR] [COLOR white]Vavoo[/COLOR]" provider-name="[COLOR lime]Thks 2 stube Frkd[/COLOR] [COLOR yellow]by L.M.[/COLOR] [COLOR orange]@By_Black_Eagla[/COLOR]">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="script.module.requests" version="2.22.0" />
+        <import addon="script.module.resolveurl" version="5.1.0" />
+        <import addon="script.module.urlresolver" version="5.0.0" optional="true" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="main.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Aguiavavoo Live TV</summary>
+        <description lang="pt">[COLOR silver]Águia[/COLOR][COLOR dimgrey] Vavoo[/COLOR] [COLOR orange]é um addon da familia blackeagle team. TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
+        <disclaimer lang="en_GB">The author of this addon do not host any of the content which is found and have no affiliation with any of the content providers. This addon simply searches websites for content.</disclaimer>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
 <addon id="plugin.video.aguilaimperial" name="[COLOR orange][B]ÁGUILA IMPERIAL[/B][/COLOR]" version="1.1.2" provider-name="[COLOR orange]@By_Black_Eagle[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />

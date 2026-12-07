@@ -1,0 +1,8 @@
+[
+  {
+    "categoria": "Lista Principal",
+    "servidores": [
+      { "nome": "Servidor 1", "dns": "http://cldnew.com:80", "username": "15fernando", "password": "10jucilene" }
+    ]
+  }
+]

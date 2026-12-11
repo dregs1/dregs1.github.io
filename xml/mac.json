@@ -2,8 +2,8 @@
   "portals": [
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_1[/COLOR]",
-      "url": "http://pro.dynexisis.xyz:80",
-      "mac": "00:1A:79:79:AE:9B"
+      "url": "http://185.102.171.235:80",
+      "mac": "00:1A:79:7C:6C:B5"
     },
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_2[/COLOR]",
@@ -22,8 +22,8 @@
     },
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_5[/COLOR]",
-      "url": "http://torcidaiptv.gentv.to:8080",
-      "mac": "00:1A:79:4E:FB:EA"
+      "url": "http://trabzonvip.xyz:8080",
+      "mac": "00:1A:79:13:56:F6"
     }
   ]
 }

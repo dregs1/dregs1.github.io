@@ -2,54 +2,28 @@
   "portals": [
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_1[/COLOR]",
-      "url": "http://111.1234vb.com",
-      "mac": "00:1A:79:6a:19:ae"
+      "url": "http://fastopen.live:8080",
+      "mac": "00:1A:79:76:ac:79"
     },
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_2[/COLOR]",
-      "url": "http://nicolaj.123tv.to:8080",
-      "mac": "00:1A:79:59:0E:74"
+      "url": "http://dsaiiiilllliillsad.cdnip.online:8080",
+      "mac": "00:1A:79:89:8d:8e"
     },
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_3[/COLOR]",
-      "url": "http://tkiptv.net:80",
-      "mac": "00:1A:79:A2:B5:C4"
+      "url": "http://safetv.vip:8080",
+      "mac": "00:1A:79:AF:83:94"
     },
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_4[/COLOR]",
-      "url": "http://euro-deluxe.com:8080",
-      "mac": "00:1A:79:13:54:A2"
+      "url": "http://ayasat.123tv.to:8080",
+      "mac": "00:1A:79:DC:9F:98"
     },
     {
       "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_5[/COLOR]",
-      "url": "http://line.turbohdtv.com:80",
-      "mac": "00:1A:79:D6:DC:71"
-    },
-    {
-      "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_6[/COLOR]",
-      "url": "http://tugatv.123tv.to:8080",
-      "mac": "00:1A:79:B5:19:61"
-    },
-    {
-      "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_7[/COLOR]",
-      "url": "http://tkiptv.net:80",
-      "mac": "00:1A:79:79:DA:88"
-    },
-    {
-      "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_8[/COLOR]",
-      "url": "http://lefanten.com:8080",
-      "mac": "00:1A:79:22:B0:46"
-    },
-    {
-      "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_9[/COLOR]",
-      "url": "http://line.turbohdtv.com:80",
-      "mac": "00:1A:79:5E:16:18"
-    },
-    {
-      "name": "[COLOR gold]Águia [COLOR cyan]Branca [COLOR red]portal_10[/COLOR]",
-      "url": "http://4kpro2.com:8789",
-      "mac": "00:1A:79:04:8F:1D"
-   
+      "url": "http://ayasat.123tv.to:8080",
+      "mac": "00:1A:79:76:10:66"
     }
   ]
 }

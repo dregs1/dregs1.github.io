@@ -1,19 +1,29 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.Dwight_Farrokh_Lista" name="[COLORred] Dwight_[COLORgold]Farrokh_Lista[/COLOR]" version="2.9" provider-name="[COLORred] Dwight_[COLORgold]Farrokh_Lista[/COLOR]+[COLORgold]by_black_eagle[/COLOR]">
-  <extension point="xbmc.python.pluginsource"
-			library="default.py">
-		<provides>video</provides>
+<addon id="plugin.video.Dwight_Farrokh_Lista" name="[B][COLOR FFF2F0E3]DWIGHT[/COLOR] [COLOR FFB197E8]FARROKH[/COLOR] [COLOR FFF8B651]LISTA[/COLOR][/B]" version="3.2.6" provider-name="[COLOR FFF2F0E3]DWIGHT[/COLOR] [COLOR FFB197E8]FARROKH[/COLOR] [COLOR FFF8B651]LISTA[/COLOR]+[COLOR FFF8B651]by_black_eagle[/COLOR]">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
   </extension>
-	 <extension point="xbmc.addon.metadata">
-         <summary>Canais de Televisão, desportos e mais...</summary>
-		<description lang="en">[COLOR red]Dwight_[/COLOR] [COLORorange]Farrokh_Lista[/COLOR] [COLORorange]é um addon homenagem Dwight_Farrokh_Lista .TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
-		<platform>all</platform>
-		<assets>
-       <icon>icon.png</icon>
-       <fanart>fanart.jpg</fanart>
-       <screenshot>resources/screenshots/1.jpg</screenshot>
-       <screenshot>resources/screenshots/2.jpg</screenshot>
-       <screenshot>resources/screenshots/3.jpg</screenshot>
+  <extension point="xbmc.python.script" library="launcher.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">Canais de Televisão, desportos e mais...</summary>
+    <summary lang="pt_BR">Canais de Televisão, desportos e mais...</summary>
+    <description lang="en">[COLOR FFF2F0E3]DWIGHT[/COLOR] [COLOR FFB197E8]FARROKH[/COLOR] [COLOR FFF8B651]LISTA[/COLOR] [COLOR FFDCD6EA]é um addon homenagem[/COLOR] [COLOR FFF2F0E3]DWIGHT[/COLOR] [COLOR FFB197E8]FARROKH[/COLOR] [COLOR FFF8B651]LISTA[/COLOR] [COLOR FFDCD6EA].TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
+    <description lang="pt_BR">[COLOR FFF2F0E3]DWIGHT[/COLOR] [COLOR FFB197E8]FARROKH[/COLOR] [COLOR FFF8B651]LISTA[/COLOR] [COLOR FFDCD6EA]é um addon homenagem[/COLOR] [COLOR FFF2F0E3]DWIGHT[/COLOR] [COLOR FFB197E8]FARROKH[/COLOR] [COLOR FFF8B651]LISTA[/COLOR] [COLOR FFDCD6EA].TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
+    <disclaimer lang="en_GB">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
+    <disclaimer lang="pt_BR">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
+    <platform>all</platform>
+    <language>pt br en</language>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
     </assets>
-</extension>
+    <news></news>
+  </extension>
 </addon>

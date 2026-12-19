@@ -1,23 +1,29 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.aguia-branca" name="[COLOR maroon]ÁGUIA[/COLOR] [COLOR gold]BRANCA[/COLOR]" version="22.51" provider-name="[COLOR yellow]by_black_eagle[/COLOR]">
-    <requires>
-		<import addon="xbmc.python" version="3.0.0"/>
-		<import addon="script.module.requests" version="2.25.1+matrix.1"/>
-	</requires>
-	<extension point="xbmc.python.pluginsource" library="addon.py">
-		<provides>video</provides>
-	</extension>
-	<extension point="xbmc.addon.metadata">
-		<platform>all</platform>
-		<summary lang="en">[COLORred] LIVE-TV, VOD, SÉRIES[/COLOR] KODi Matrix KODi Nexus</summary>
-		<description lang="en">[COLOR red]Águia[/COLOR] [COLORorange]Branca[/COLOR] [COLORorange]é um addon da familia blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
-		<platform>all</platform>
-		<assets>
-       <icon>icon.png</icon>
-       <fanart>fanart.jpg</fanart>
-       <screenshot>resources/screenshots/1.jpg</screenshot>
-       <screenshot>resources/screenshots/2.jpg</screenshot>
-       <screenshot>resources/screenshots/3.jpg</screenshot>
+<addon id="plugin.video.aguia-branca" name="[B][COLOR FFF0C030]ÁGUIA[/COLOR] [COLOR FF62B5CC]BRANCA[/COLOR][/B]" version="23.2.52" provider-name="[COLOR yellow]by_black_eagle[/COLOR]">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.python.script" library="launcher.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">[COLOR FF62B5CC] LIVE-TV, VOD, SÉRIES[/COLOR] — portal Stalker (MAC)</summary>
+    <summary lang="pt_BR">[COLOR FF62B5CC] Canais de Televisão, filmes, séries e mais...[/COLOR]</summary>
+    <description lang="en">[COLOR FFF0C030]Águia[/COLOR] [COLOR FF62B5CC]Branca[/COLOR] [COLOR FF97AAB4]é um addon da familia blackeagle com interface estilo IBO. Autenticação por MAC (portal Stalker) — os portais vêm do link remoto fixo no default.py (mac.json), como no addon ÁGUIA BRANCA original. TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
+    <description lang="pt_BR">[COLOR FFF0C030]Águia[/COLOR] [COLOR FF62B5CC]Branca[/COLOR] [COLOR FF97AAB4]é um addon da familia blackeagle com interface estilo IBO. Autenticação por MAC (portal Stalker) — os portais vêm do link remoto fixo no default.py (mac.json), como no addon ÁGUIA BRANCA original. TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
+    <disclaimer lang="en_GB">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
+    <disclaimer lang="pt_BR">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
+    <platform>all</platform>
+    <language>pt br en</language>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
     </assets>
-	</extension>
+    <news>v23.2.1 - TSPROXY.PY COMO PLAYER PADRÃO DOS CANAIS AO VIVO: como o portal só aceita TS (MPEG-TS), o proxy local tsproxy.py agora é o player padrão SETADO — ao instalar/atualizar, qualquer formato salvo por testes de versões anteriores (HLS m3u8 / f4mTester) é redefinido automaticamente para TS uma única vez (na primeira abertura), e o botão Formato passa a mostrar 'TS · tsproxy' com a opção marcada como player padrão; o botão Formato continua disponível caso um dia seja preciso trocar. v23.2.0 - CORREÇÕES: (1) CONTADOR POR CATEGORIA: as abas de Filmes e Séries agora mostram a quantidade de itens de CADA categoria (ex.: Ação 423, Comédia 187) — o número vem do próprio portal (total_items), buscado em paralelo (uma chamada leve por categoria) e guardado em cache pelo mesmo prazo das categorias; o botão 'Todos' e os cards da home mostram o total do portal; o contador atualiza sozinho, ao vivo, logo depois de abrir a tela. (2) CANAIS NO FORMATO HLS E F4MTESTER: o link do canal agora é TESTADO de verdade antes de abrir — se o portal serve um manifesto m3u8 real, o hlsproxy entrega o manifesto verdadeiro; se o canal é MPEG-TS (a maioria), o addon cai no relay TS (tsproxy) e o canal CONTINUA tocando (antes a URL era convertida de .ts para .m3u8 às cegas e apontava para um arquivo que não existe: nada reproduzia); no f4mTester, canais TS abrem com streamtype=TSDOWNLOADER (o modo feito para TS ao vivo) e só m3u8 real usa HLSRETRY. (3) CAPAS DOS FILMES/SÉRIES: as capas agora aparecem assim que o download termina, sem precisar rolar a lista — a janela é redesenhada em pulso por alguns segundos após popular a grade. v23.1.0 - CORREÇÃO DO VOD/SÉRIES POR CATEGORIA: filmes e séries passam a ser baixados POR CATEGORIA (filmes|ação, filmes|comédia, …), como no addon original (getVoD/getSeries por categoria): entrar em Filmes/Séries lê só a lista de categorias (instantâneo) e o conteúdo de cada categoria é baixado na hora em que você a abre, com barra de progresso própria — nunca a biblioteca inteira de uma vez; cada categoria fica em cache (12h padrão) e é renovada individualmente. v23.0.0 - INTERFACE NOVA ESTILO IBO no estilo do Viking TV Online com a paleta da ÁGUIA BRANCA (fundo tempestade azul-petróleo, acentos OURO e azul-petróleo, logo ao lado do nome em todas as páginas), autenticação por MAC (portal Stalker) com os portais do link remoto fixo CRED_URL no default.py (o mesmo mac.json do original), EPG do portal + XMLTV opcional, metadados do portal + TMDB/TVmaze, formato dos canais no botão Formato (TS tsproxy / HLS hlsproxy / f4mTester), vodproxy para filmes e episódios, DoH, cofre cifrado para os MACs e blindagem de log.</news>
+  </extension>
 </addon>

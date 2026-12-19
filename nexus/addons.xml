@@ -758,25 +758,6 @@ Addon criado por BlackEagle.
   </extension>
 </addon>
 
-<addon id="plugin.video.black.lince" name="[COLORred]black [COLORgrey] lince[/COLOR]" version="1.4" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
-  <extension point="xbmc.python.pluginsource"
-			library="default.py">
-		<provides>video</provides>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-		<summary>Canais de Televisão, desportos e mais...</summary>
-		<description lang="en">[COLOR yellow]black[/COLOR] [COLORorange]lince[/COLOR] [COLORorange]é um addon da familia BlackEagle Team.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
-		<platform>all</platform>
-		<assets>
-       <icon>icon.png</icon>
-       <fanart>fanart.jpg</fanart>
-       <screenshot>resources/screenshots/1.jpg</screenshot>
-       <screenshot>resources/screenshots/2.jpg</screenshot>
-       <screenshot>resources/screenshots/3.jpg</screenshot>
-    </assets>
-    </extension>
-</addon>
-
 <addon id="plugin.video.blackeagleplaylist" name="[COLOR red]Blackeagle[/COLOR][COLOR black]Playlist[/COLOR] [COLORcyan]Matrix[/COLOR]" version="1.0.6" provider-name="[COLOR orange]@by_blak_eagle[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
@@ -1484,31 +1465,6 @@ v1.0.0 - Initial Release.
         </assets>
         <news>Total CleanUp of Providers : Checked and Cleaned as of June 2023. [CR] Check ChangeLog For More Details.</news>
     </extension>
-</addon>
-
-<addon id="plugin.video.steel_eagle" name="[COLORgrey]Steel [COLORmaroon]Eagle[/COLOR]" version="2.1.5" provider-name="[COLORchocolate]@by_black[COLORgold]_eagle[/COLOR]">
-   <extension point="xbmc.python.pluginsource"
-			library="default.py">
-		<provides>video</provides>
-  </extension>
-  <extension point="xbmc.addon.metadata">
-	<summary lang="en">[COLOR maroon] Only for the best!!![/COLOR] </summary>
-	<language>en</language>
-	<summary lang="en">[COLORgrey]Steel [COLORmaroon]Eagle[/COLOR] [COLORorange]is an add-on from the  Blackeagle family. ALL LINKS ARE AVAILABLE ON THE INTERNET![/COLOR]</summary>
-	<summary lang="pt">[COLORgrey]Steel [COLORmaroon]Eagle[/COLOR] [COLORorange]é um addon da familia  Blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</summary>
-	<description lang="en">[COLORgrey]Steel [COLORmaroon]Eagle[/COLOR] [COLORorange]is an add-on from the  Blackeagle family. ALL LINKS ARE AVAILABLE ON THE INTERNET![/COLOR]</description>
-	<description lang="pt">[COLORgrey]Steel [COLORmaroon]Eagle[/COLOR] [COLORorange]é um addon da familia  Blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
-    <disclaimer lang="en">The author is in no way affiliated with Kodi, Team Kodi or the XBMC Foundation. This is a non-profit resource.</disclaimer>
-	<disclaimer lang="pt">O autor não é de forma alguma afiliado ao Kodi, Team Kodi ou a XBMC Foundation. Este é um recurso sem fins lucrativos.</disclaimer>
-<platform>all</platform>
-	<assets>
-		<icon>icon.png</icon>
-	   <fanart>fanart.jpg</fanart>
-	   <media>resources/medias/home.jpg</media>
-	   <media>resources/medias/movies.jpg</media>
-	   <media>resources/medias/series.jpg</media>
-	</assets>
-  </extension>
 </addon>
 
 <addon id="plugin.video.themoviedb.helper"

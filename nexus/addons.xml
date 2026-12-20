@@ -1388,6 +1388,54 @@ v1.0.0 - Initial Release.
   </assets>
 </extension>
 </addon>
+<addon id="plugin.video.tugaflix" name="TugaFlix" version="1.0.8" provider-name="Community">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="pt">TugaFlix - Filmes e Séries online grátis</summary>
+    <summary lang="en">TugaFlix - Movies and TV Shows online</summary>
+    <description lang="pt">Addon para ver filmes e séries do TugaFlix diretamente no Kodi.</description>
+    <description lang="en">Watch movies and TV shows from TugaFlix directly in Kodi.</description>
+    <platform>all</platform>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+    <news>
+1.0.7
+- Adicionado suporte a legendas em português da fonte (tugaflix.site / tuga.best)
+  * As legendas PT sao extraidas do parametro c1_file do embed Streamtape
+    (URL construida por tuga.best com sub=*.por.srt para filmes e .por.vtt
+    para episodios de serie)
+  * As legendas sao definidas via listitem.setSubtitles() durante a
+    reproducao, ativando automaticamente no Kodi
+
+1.0.6
+- Corrigidos 3 bugs que só aparecem num Kodi real (a v1.0.5 não funcionava):
+  * xbmcplugin.addDirectoryItem usava isfolder= em vez de isFolder= -&gt; os menus
+    Filmes, Series e Episodios devolviam "Router error" e nao listavam nada
+  * xbmcgui.INPUT_TEXT nao existe -&gt; a Pesquisar rebentava (usa INPUT_ALPHANUM)
+  * rótulo com o ano repetido ("Titulo (2026) (2026)")
+- Verificado num Kodi 21.3 real: 35 testes (menu, listagens, filtros,
+  temporadas/episodios, reproducao de filme e de episodio com o stream a
+  avancar, e pesquisa)
+
+1.0.5
+- Corrigida a instalação: o zip passa a conter a pasta plugin.video.tugaflix (o Kodi ignora zips sem pasta raiz)
+- Corrigidos os menus Géneros, Anos e País (o site usa /ano/, não /year/, e já não expõe esses links em /filmes/)
+- Listagens de filmes e séries passam a usar as páginas reais do site, com cartazes, títulos e rating
+- Corrigida a pesquisa: passa a usar /filmes/?s= e /series/?s= (/?s= não devolvia resultados)
+- Corrigidos os filmes com sufixo -vp que falhavam ao reproduzir (301 sem follow)
+- Decodificadas as entidades HTML (&amp;#038;) nos URLs do player, reposta as legendas
+- Títulos e cartazes dos episódios agora são extraídos da página da temporada
+- Paginação com filtros já não perde o filtro na página seguinte
+    </news>
+  </extension>
+</addon>
 <addon id="plugin.video.viking.tv.online" name="[B][COLOR FFE8E8E8]VIKING[/COLOR] [COLOR FFE01A22]TV[/COLOR] [COLOR FFF5B719]ONLINE[/COLOR][/B]" version="3.2.2" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />

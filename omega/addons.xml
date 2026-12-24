@@ -660,19 +660,32 @@ Addon criado por BlackEagle.
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.aguiagold" name="[COLORred]Aguia[COLORgold]Gold[/COLOR]" version="3.2.8" provider-name="[COLORchocolate]@by_black[COLORgold]_eagle[/COLOR]">
+<addon id="plugin.video.aguiagold" name="[B][COLOR FFFF7000]AGUIA[/COLOR] [COLOR FFF0A500]GOLD[/COLOR][/B]" version="3.3.7" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+  </requires>
   <extension point="xbmc.python.pluginsource" library="default.py">
-		<provides>video</provides>
+    <provides>video</provides>
   </extension>
-	<extension point="xbmc.addon.metadata">
-    <summary lang="en_GB">[COLORred]Aguia[COLORgold]Gold[/COLOR]</summary>
-    <description lang="en_GB">[COLOR red]Aguia[/COLOR] [COLOR gold]Gold[/COLOR] [COLORorange]is an add-on from the  Blackeagle Team family. ALL LINKS ARE AVAILABLE ON THE INTERNET![/COLOR]</description>
-    <language>en</language>
+  <extension point="xbmc.python.script" library="launcher.py">
+    <provides>executable</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py" start="login" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en">[COLOR maroon] Canais de Televisão, desportos e mais...[/COLOR] </summary>
+    <summary lang="pt_BR">[COLOR maroon] Canais de Televisão, desportos e mais...[/COLOR] </summary>
+    <description lang="en">[COLOR grey]aguia [COLOR orange]gold[COLOR FFF0A500]é um addon da familia blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET! (ADDON AGUIA GOLD)[/COLOR]</description>
+    <description lang="pt_BR">[COLOR grey]aguia [COLOR orange]gold[COLOR FFF0A500]é um addon da familia blackeagle.TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET! (ADDON AGUIA GOLD)[/COLOR]</description>
+    <disclaimer lang="en_GB">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
+    <disclaimer lang="pt_BR">Este addon não fornece nem hospeda conteúdo; os links são os mesmos disponíveis na internet.</disclaimer>
     <platform>all</platform>
-      <assets>
-        <icon>icon.png</icon>
-	<fanart>fanart.jpg</fanart>
+    <language>pt br en</language>
+    <license>GPL-2.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
     </assets>
+    <news>v3.3.1 - Integração M3U e Stalker com fonte remota gold.json.</news>
   </extension>
 </addon>
 <addon id="plugin.video.aguiavavoo" version="20.7.3" name="[COLOR red]Aguia[/COLOR] [COLOR white]Vavoo[/COLOR]" provider-name="[COLOR lime]Thks 2 stube Frkd[/COLOR] [COLOR yellow]by L.M.[/COLOR] [COLOR orange]@By_Black_Eagla[/COLOR]">

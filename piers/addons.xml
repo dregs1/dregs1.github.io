@@ -660,7 +660,7 @@ Addon criado por BlackEagle.
     </assets>
   </extension>
 </addon>
-<addon id="plugin.video.aguiagold" name="[B][COLOR FFFF7000]AGUIA[/COLOR] [COLOR FFF0A500]GOLD[/COLOR][/B]" version="3.3.7" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
+<addon id="plugin.video.aguiagold" name="[B][COLOR FFFF7000]AGUIA[/COLOR] [COLOR FFF0A500]GOLD[/COLOR][/B]" version="3.3.9" provider-name="[COLOR orange]@by_black_eagle[/COLOR]">
   <requires>
     <import addon="xbmc.python" version="3.0.0" />
   </requires>

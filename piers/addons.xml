@@ -688,7 +688,7 @@ Addon criado por BlackEagle.
     <news>v3.3.1 - Integração M3U e Stalker com fonte remota gold.json.</news>
   </extension>
 </addon>
-<addon id="plugin.video.aguiavavoo" version="20.7.3" name="[COLOR red]Aguia[/COLOR] [COLOR white]Vavoo[/COLOR]" provider-name="[COLOR lime]Thks 2 stube Frkd[/COLOR] [COLOR yellow]by L.M.[/COLOR] [COLOR orange]@By_Black_Eagla[/COLOR]">
+<addon id="plugin.video.aguiavavoo" version="20.7.5" name="Eagle Vavoo" provider-name="[COLOR orange]blackeagle[/COLOR]">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" version="2.22.0" />
@@ -699,8 +699,8 @@ Addon criado por BlackEagle.
         <provides>video</provides>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en">Aguiavavoo Live TV</summary>
-        <description lang="pt">[COLOR silver]Águia[/COLOR][COLOR dimgrey] Vavoo[/COLOR] [COLOR orange]é um addon da familia blackeagle team. TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
+        <summary lang="en">Eagle Vavoo Live TV</summary>
+        <description lang="pt">[COLOR gold]EAGLE[/COLOR][COLOR orange] VAVOO[/COLOR] [COLOR orange]é um addon da familia blackeagle team. TODOS OS LINKS ESTÃO DISPONIVEIS NA INTERNET![/COLOR]</description>
         <disclaimer lang="en_GB">The author of this addon do not host any of the content which is found and have no affiliation with any of the content providers. This addon simply searches websites for content.</disclaimer>
         <assets>
             <icon>icon.png</icon>
